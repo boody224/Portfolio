@@ -1,0 +1,339 @@
+/* ===================================
+   AI Card Special Styling
+   =================================== */
+
+.ai-special-card {
+    position: relative;
+    background: linear-gradient(135deg, 
+        rgba(99, 102, 241, 0.1) 0%, 
+        rgba(139, 92, 246, 0.1) 50%,
+        rgba(236, 72, 153, 0.1) 100%);
+    border: 2px solid transparent;
+    border-radius: 20px;
+    padding: 2rem;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 0 30px rgba(99, 102, 241, 0.3),
+        0 0 60px rgba(139, 92, 246, 0.2),
+        inset 0 0 20px rgba(99, 102, 241, 0.1);
+}
+
+.ai-special-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, 
+        #6366f1, #8b5cf6, #ec4899, #6366f1);
+    background-size: 300% 300%;
+    border-radius: 20px;
+    z-index: -1;
+    animation: aiGradientShift 4s ease infinite;
+    opacity: 0.8;
+}
+
+@keyframes aiGradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.ai-special-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 
+        0 0 50px rgba(99, 102, 241, 0.6),
+        0 0 100px rgba(139, 92, 246, 0.4),
+        0 20px 40px rgba(0, 0, 0, 0.3),
+        inset 0 0 30px rgba(99, 102, 241, 0.2);
+}
+
+/* Neural Network Background */
+.ai-neural-network {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.3;
+}
+
+.ai-node {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: radial-gradient(circle, #6366f1, transparent);
+    border-radius: 50%;
+    animation: aiNodePulse 2s ease-in-out infinite;
+}
+
+@keyframes aiNodePulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: scale(1.5);
+        opacity: 1;
+    }
+}
+
+.ai-connection {
+    position: absolute;
+    height: 1px;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(99, 102, 241, 0.5), 
+        transparent);
+    transform-origin: left center;
+    animation: aiConnectionFlow 3s linear infinite;
+}
+
+@keyframes aiConnectionFlow {
+    0% {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    50% {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scaleX(1);
+    }
+}
+
+/* AI Icon Special Styling */
+.ai-special-card .interest-icon {
+    font-size: 4rem;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.8));
+    animation: aiIconGlow 2s ease-in-out infinite;
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes aiIconGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.8));
+    }
+    50% {
+        filter: drop-shadow(0 0 40px rgba(139, 92, 246, 1));
+    }
+}
+
+/* Brain Particles */
+.ai-particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: radial-gradient(circle, #6366f1, transparent);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: aiParticleFloat 4s ease-in-out infinite;
+}
+
+@keyframes aiParticleFloat {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+        opacity: 0;
+    }
+}
+
+/* AI Text Styling */
+.ai-special-card h5 {
+    position: relative;
+    z-index: 1;
+    font-weight: 700;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+    animation: aiTextPulse 3s ease-in-out infinite;
+}
+
+@keyframes aiTextPulse {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.3);
+    }
+}
+
+/* Holographic Effect */
+.ai-hologram {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        transparent 0%,
+        rgba(99, 102, 241, 0.1) 50%,
+        transparent 100%
+    );
+    animation: aiHologramScan 3s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+}
+
+@keyframes aiHologramScan {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(200%);
+    }
+}
+
+/* Digital Rain Effect */
+.ai-digital-rain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.ai-rain-drop {
+    position: absolute;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: rgba(99, 102, 241, 0.6);
+    animation: aiRainFall 3s linear infinite;
+}
+
+@keyframes aiRainFall {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(300%);
+        opacity: 0;
+    }
+}
+
+/* Circuit Board Pattern */
+.ai-circuit {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(90deg, rgba(99, 102, 241, 0.1) 1px, transparent 1px),
+        linear-gradient(rgba(99, 102, 241, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+    z-index: 0;
+    animation: aiCircuitFlow 20s linear infinite;
+}
+
+@keyframes aiCircuitFlow {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 20px 20px;
+    }
+}
+
+/* Glow Orb */
+.ai-glow-orb {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, 
+        rgba(99, 102, 241, 0.4), 
+        rgba(139, 92, 246, 0.2), 
+        transparent);
+    border-radius: 50%;
+    filter: blur(20px);
+    animation: aiOrbMove 8s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes aiOrbMove {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(50px, -30px) scale(1.2);
+    }
+    50% {
+        transform: translate(100px, 20px) scale(0.8);
+    }
+    75% {
+        transform: translate(30px, 50px) scale(1.1);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .ai-special-card {
+        padding: 1.5rem;
+    }
+    
+    .ai-special-card .interest-icon {
+        font-size: 3rem;
+    }
+    
+    .ai-glow-orb {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Dark Mode Adjustments */
+body.dark-mode .ai-special-card {
+    background: linear-gradient(135deg, 
+        rgba(99, 102, 241, 0.15) 0%, 
+        rgba(139, 92, 246, 0.15) 50%,
+        rgba(236, 72, 153, 0.15) 100%);
+    box-shadow: 
+        0 0 40px rgba(99, 102, 241, 0.4),
+        0 0 80px rgba(139, 92, 246, 0.3),
+        inset 0 0 30px rgba(99, 102, 241, 0.15);
+}
+
+body.dark-mode .ai-special-card:hover {
+    box-shadow: 
+        0 0 60px rgba(99, 102, 241, 0.7),
+        0 0 120px rgba(139, 92, 246, 0.5),
+        0 20px 40px rgba(0, 0, 0, 0.5),
+        inset 0 0 40px rgba(99, 102, 241, 0.25);
+}

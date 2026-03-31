@@ -1,0 +1,255 @@
+/* ===================================
+   Custom Creative Cursor
+   =================================== */
+
+* {
+    cursor: none !important;
+}
+
+/* Main Cursor */
+.custom-cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--primary-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    transition: all 0.15s ease;
+    mix-blend-mode: difference;
+}
+
+/* Cursor Dot */
+.custom-cursor-dot {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 10000;
+    transition: transform 0.1s ease;
+}
+
+/* Hover State */
+.custom-cursor.hover {
+    width: 50px;
+    height: 50px;
+    background: rgba(99, 102, 241, 0.1);
+    border-color: var(--secondary-color);
+}
+
+.custom-cursor-dot.hover {
+    transform: scale(2);
+    background: var(--secondary-color);
+}
+
+/* Click State */
+.custom-cursor.click {
+    transform: scale(0.8);
+}
+
+.custom-cursor-dot.click {
+    transform: scale(0.5);
+}
+
+/* Text Selection State */
+.custom-cursor.text {
+    width: 2px;
+    height: 30px;
+    border-radius: 0;
+    border: none;
+    background: var(--primary-color);
+}
+
+/* Link Hover State */
+.custom-cursor.link {
+    width: 60px;
+    height: 60px;
+    background: rgba(251, 191, 36, 0.15);
+    border-color: #fbbf24;
+}
+
+.custom-cursor-dot.link {
+    background: #fbbf24;
+    transform: scale(1.5);
+}
+
+/* Button Hover State */
+.custom-cursor.button {
+    width: 70px;
+    height: 70px;
+    background: rgba(99, 102, 241, 0.2);
+    border: 3px solid var(--primary-color);
+}
+
+.custom-cursor-dot.button {
+    transform: scale(0);
+}
+
+/* Image Hover State */
+.custom-cursor.image {
+    width: 80px;
+    height: 80px;
+    border: 3px dashed var(--secondary-color);
+    background: transparent;
+}
+
+/* Input Focus State */
+.custom-cursor.input {
+    width: 40px;
+    height: 40px;
+    border-color: #10b981;
+    background: rgba(16, 185, 129, 0.1);
+}
+
+/* Drag State */
+.custom-cursor.drag {
+    width: 100px;
+    height: 100px;
+    border-style: dashed;
+    animation: rotateCursor 2s linear infinite;
+}
+
+@keyframes rotateCursor {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Loading State */
+.custom-cursor.loading {
+    width: 40px;
+    height: 40px;
+    border: 3px solid transparent;
+    border-top-color: var(--primary-color);
+    border-right-color: var(--secondary-color);
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Cursor Trail */
+.cursor-trail-particle {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9998;
+    animation: trailFade 0.6s ease-out forwards;
+}
+
+@keyframes trailFade {
+    0% {
+        opacity: 0.8;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0);
+    }
+}
+
+/* Ripple Effect on Click */
+.cursor-ripple {
+    position: fixed;
+    border: 2px solid var(--primary-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9997;
+    animation: rippleExpand 0.6s ease-out forwards;
+}
+
+@keyframes rippleExpand {
+    0% {
+        width: 20px;
+        height: 20px;
+        opacity: 1;
+    }
+    100% {
+        width: 100px;
+        height: 100px;
+        opacity: 0;
+    }
+}
+
+/* Magnetic Effect Helper */
+.magnetic {
+    transition: transform 0.3s ease;
+}
+
+/* Dark Mode Adjustments */
+body.dark-mode .custom-cursor {
+    border-color: #8b5cf6;
+}
+
+body.dark-mode .custom-cursor-dot {
+    background: #8b5cf6;
+}
+
+/* Mobile - Hide Custom Cursor */
+@media (max-width: 768px) {
+    .custom-cursor,
+    .custom-cursor-dot,
+    .cursor-trail-particle,
+    .cursor-ripple {
+        display: none !important;
+    }
+    
+    * {
+        cursor: auto !important;
+    }
+}
+
+/* Smooth Cursor Movement */
+.custom-cursor,
+.custom-cursor-dot {
+    will-change: transform;
+}
+
+/* Cursor Text */
+.custom-cursor::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 10px;
+    color: var(--primary-color);
+    font-weight: bold;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.custom-cursor.show-text::after {
+    opacity: 1;
+}
+
+/* Cursor Glow */
+.custom-cursor.glow {
+    box-shadow: 0 0 20px var(--primary-color);
+}
+
+/* Pulse Effect */
+.custom-cursor.pulse {
+    animation: cursorPulse 1s ease-in-out infinite;
+}
+
+@keyframes cursorPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/background.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/cursor.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/Gemini_Generated_Image_9irj1d9irj1d9irj.png" alt="BOODY Logo" class="navbar-logo me-2">
+                <span>BOODY</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                
+                <!-- Dark/Light Mode Toggle -->
+                <button class="theme-toggle ms-3" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-10 col-sm-12 mb-4 mb-lg-0">
+                    <div class="hero-badge mb-3 animate-bounce-in">
+                        <span class="wave">👋</span> Welcome to my portfolio
+                    </div>
+                    <h1 class="hero-title mb-4 animate-slide-up">
+                        I'm building <span class="gradient-text animate-glow">websites & brands</span> that people remember
+                    </h1>
+                    <p class="hero-subtitle mb-5 animate-fade-in-left">A passionate developer crafting exceptional digital experiences with modern technologies and creative solutions</p>
+                    <div class="hero-buttons animate-scale-in">
+                        <a href="projects.html" class="btn btn-primary btn-lg me-3">View My Work</a>
+                        <a href="contact.html" class="btn btn-outline-primary btn-lg">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-10 col-sm-12">
+                    <div class="profile-image-container animate-rotate-in">
+                        <img src="images\Gemini_Generated_Image_spr7u0spr7u0spr7.png" alt="Abdelrahman Sameh" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-badge mb-3">
+                        <span>💼 Portfolio</span>
+                    </div>
+                    <h2 class="section-title mb-3">Featured Projects</h2>
+                    <p class="section-subtitle">Explore my latest work and creative solutions</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Featured Project 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/placeholder.svg" alt="On-Site Platform">
+                            <div class="project-overlay">
+                                <a href="https://github.com/boody224/on-site" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm" title="View on GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>On-Site Platform</h4>
+                            <p>A comprehensive platform for managing all field operations, projects and team coordination.</p>
+                            <div class="project-tags">
+                                <span class="badge">Platform</span>
+                                <span class="badge">Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Project 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/placeholder.svg" alt="E-Commerce Platform">
+                            <div class="project-overlay">
+                                <a href="https://github.com/boody224/ecommer" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm" title="View on GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>E-Commerce Platform</h4>
+                            <p>A fully integrated e-commerce platform with shopping cart, payment and product management.</p>
+                            <div class="project-tags">
+                                <span class="badge">E-Commerce</span>
+                                <span class="badge">Shopping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Project 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/placeholder.svg" alt="Blood Bank">
+                            <div class="project-overlay">
+                                <a href="https://github.com/boody224/blood" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm" title="View on GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>Blood Bank</h4>
+                            <p>A blood donation management system connecting donors with recipients and blood banks.</p>
+                            <div class="project-tags">
+                                <span class="badge">Healthcare</span>
+                                <span class="badge">Donation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Let's Work Together</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-badge mb-3">
+                        <span>⚡ Expertise</span>
+                    </div>
+                    <h2 class="section-title mb-3">My Skills</h2>
+                    <p class="section-subtitle">Technologies and tools I work with</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <h4>HTML</h4>
+                        <p>Semantic markup and accessibility</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt skill-icon"></i>
+                        <h4>CSS</h4>
+                        <p>Responsive design and animations</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="skill-card">
+                        <i class="fab fa-js skill-icon"></i>
+                        <h4>JavaScript</h4>
+                        <p>Interactive and dynamic programming</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="skill-card">
+                        <i class="fab fa-python skill-icon"></i>
+                        <h4>Python</h4>
+                        <p>Backend development and scripting</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="cta-badge mb-4">
+                        <span>🚀 Let's Collaborate</span>
+                    </div>
+                    <h2 class="cta-title mb-4">Ready to Work Together?</h2>
+                    <p class="cta-subtitle mb-5">Let's create something amazing together. Get in touch with me today!</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-light btn-lg me-3">Get In Touch</a>
+                        <a href="projects.html" class="btn btn-outline-light btn-lg">View My Work</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to top" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/cursor.js"></script>
+</body>
+</html>
